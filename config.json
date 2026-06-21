@@ -1,0 +1,15 @@
+{
+  "TOKEN": "YOUR_DISCORD_BOT_TOKEN_HERE",
+  "GUILD_ID": "YOUR_GUILD_ID_HERE",
+  "VERIFY_CHANNEL_ID": "YOUR_VERIFY_CHANNEL_ID_HERE",
+  "ADMIN_REVIEW_CHANNEL_ID": "YOUR_ADMIN_REVIEW_CHANNEL_ID_HERE",
+  "ADMIN_ROLE_ID": "YOUR_ADMIN_ROLE_ID_HERE",
+  "ROBLOX_API_URL": "https://users.roblox.com/v1/users/",
+  "VERIFICATION_QUESTIONS": [
+    "ما هو القانون الأول في السيرفر؟",
+    "اذكر قاعدة واحدة من قواعد السيرفر.",
+    "ماذا تفعل إذا رأيت شخصاً يخالف القوانين؟",
+    "ما هي عقوبة السب والشتم في السيرفر؟",
+    "هل يسمح بنشر روابط خارجية في السيرفر؟"
+  ]
+}
